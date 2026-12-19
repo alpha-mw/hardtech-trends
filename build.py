@@ -338,7 +338,7 @@ def timeline(entries):
         for j,line in enumerate(textwrap.wrap(excerpt, width=52)):
             parts.append(txt(172,y+29+19*j,line,'class="small"'))
         parts.append('</g>')
-    return '<h2>变更时间轴</h2><p class="note">按日期倒序；摘要摘录自已有条目，完整内容保留在变更列表。</p>' + scroll(''.join(parts)+'</svg>')
+    return '<h2>变更时间轴</h2><p class="note">按日期倒序；摘要摘录自已有条目，完整内容保留在变更列表。</p>' + scroll('\n'.join(parts)+'\n</svg>')
 
 
 THEME_INIT = """<script>(function(){try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}})();</script>"""
